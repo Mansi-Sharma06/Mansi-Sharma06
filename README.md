@@ -908,11 +908,13 @@ Thanks for stopping by! 🚀
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Albert%20Einstein&quote=Don't%20listen%20to%20the%20person%20who%20has%20the%20answers%3B%20listen%20to%20the%20person%20who%20has%20the%20questions.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Wayne%20Gretzky&quote=Procrastination%20is%20one%20of%20the%20most%20common%20and%20deadliest%20of%20diseases%20and%20its%20toll%20on%20success%20and%20happiness%20is%20heavy.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
